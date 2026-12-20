@@ -14,7 +14,7 @@ ROUTES = {
     'reseller-hosting/index.html': ph.reseller,
 }
 
-for mod in ('pages_hosting2', 'pages_servers', 'pages_company'):
+for mod in ('pages_hosting2', 'pages_servers', 'pages_company', 'pages_checkout'):
     try:
         m = __import__(mod)
         ROUTES.update(m.ROUTES)

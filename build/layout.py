@@ -194,6 +194,26 @@ def footer():
 <a class="wa" href="https://api.whatsapp.com/send?phone=919716077160&text=Hi,%20I'm%20Interested%20in%20your%20hosting%20services!" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp">{ic('whatsapp')}<span><b>Need Help?</b> Chat with us on WhatsApp</span></a>'''
 
 
+_CO = None
+
+
+def _to_checkout(html):
+    """Plan buttons go to the one-page checkout mock-up for every product it covers (others keep the real cart)."""
+    import re
+    global _CO
+    if _CO is None:
+        from pages_checkout import build_data
+        _CO = set(build_data()['products'])
+
+    def sub(m):
+        pid, rest = m.group(1), m.group(2)
+        if pid not in _CO:
+            return m.group(0)
+        cyc = re.search(r'billingcycle=(\w+)', rest)
+        return '/checkout/?pid=' + pid + ('&amp;billingcycle=' + cyc.group(1) if cyc else '')
+    return re.sub(r'https://www\.hosterdaddy\.com/backstage/cart\.php\?a=add&amp;pid=(\d+)([^"\']*)', sub, html)
+
+
 def page(title, desc, body, active=''):
     import re
     from components import enhance
@@ -201,4 +221,7 @@ def page(title, desc, body, active=''):
     html = (head(title, desc) + '<body>\n<a class="skip" href="#main">Skip to content</a>\n' + promo_bar() + nav(active)
             + '\n<main id="main">\n' + body + '\n</main>\n' + footer() + '\n<script src="/assets/js/site.js?v=' + V + '" defer></script>\n</body>\n</html>\n')
     html = re.sub(r'href="(/(?:company|offers)/[\w-]+)\.php"', r'href="\1/"', html)
+    html = _to_checkout(html)
+    # vercel.json opens the checkout at '/', so links to the home page name the file
+    html = html.replace('href="/"', 'href="/index.html"')
     return html.replace('currency=1&', 'currency=3&').replace('currency=1"', 'currency=3"').replace('currency=1\'', 'currency=3\'')

@@ -1,0 +1,499 @@
+{
+"147": {
+"monthly": "6.17",
+"quarterly": "16.66",
+"semiannually": "29.62",
+"annually": "51.83",
+"biennially": "88.85",
+"triennially": "111.07"
+},
+"148": {
+"monthly": "7.71",
+"quarterly": "20.83",
+"semiannually": "37.03",
+"annually": "64.80",
+"biennially": "111.09",
+"triennially": "138.87"
+},
+"149": {
+"monthly": "10.03",
+"quarterly": "27.08",
+"semiannually": "48.15",
+"annually": "84.26",
+"biennially": "144.45",
+"triennially": "180.57"
+},
+"150": {
+"monthly": "11.58",
+"quarterly": "31.25",
+"semiannually": "55.56",
+"annually": "97.24",
+"biennially": "166.69",
+"triennially": "208.37"
+},
+"151": {
+"monthly": "46.33",
+"quarterly": "138.99",
+"semiannually": "277.97",
+"annually": "555.94",
+"biennially": "1111.88",
+"triennially": "1667.83"
+},
+"497": {
+"monthly": "61.77",
+"quarterly": "185.32",
+"semiannually": "370.64",
+"annually": "741.29",
+"biennially": "1482.57",
+"triennially": "2223.86"
+},
+"498": {
+"monthly": "77.22",
+"quarterly": "231.66",
+"semiannually": "463.32",
+"annually": "926.63",
+"biennially": "1853.26",
+"triennially": "2779.89"
+},
+"491": {
+"monthly": "50.19",
+"quarterly": "143.04",
+"semiannually": "271.02",
+"annually": "511.93",
+"biennially": "963.64",
+"triennially": "1445.47"
+},
+"492": {
+"monthly": "54.05",
+"quarterly": "154.04",
+"semiannually": "291.87",
+"annually": "551.32",
+"biennially": "1037.78",
+"triennially": "1556.67"
+},
+"493": {
+"monthly": "61.77",
+"quarterly": "176.05",
+"semiannually": "333.57",
+"annually": "630.09",
+"biennially": "1186.05",
+"triennially": "1779.09"
+},
+"494": {
+"monthly": "84.94",
+"quarterly": "242.08",
+"semiannually": "458.68",
+"annually": "866.40",
+"biennially": "1630.88",
+"triennially": "2446.33"
+},
+"495": {
+"monthly": "135.14",
+"quarterly": "385.15",
+"semiannually": "729.75",
+"annually": "1378.42",
+"biennially": "2594.67",
+"triennially": "3892.02"
+},
+"144": {
+"monthly": "69.50",
+"quarterly": "198.06",
+"semiannually": "375.28",
+"annually": "708.86",
+"biennially": "1334.33",
+"triennially": "2001.50"
+},
+"145": {
+"monthly": "77.22",
+"quarterly": "231.66",
+"semiannually": "463.32",
+"annually": "926.63",
+"biennially": "1853.26",
+"triennially": "2779.89"
+},
+"146": {
+"monthly": "92.66",
+"quarterly": "277.99",
+"semiannually": "555.99",
+"annually": "1111.98",
+"biennially": "2223.95",
+"triennially": "3335.93"
+},
+"187": {
+"monthly": "92.66",
+"quarterly": "277.99",
+"semiannually": "555.99",
+"annually": "1111.98",
+"biennially": "2223.95",
+"triennially": "3335.93"
+},
+"451": {
+"monthly": "100.39",
+"quarterly": "301.16",
+"semiannually": "602.32",
+"annually": "1204.65",
+"biennially": "2409.30",
+"triennially": "3613.95"
+},
+"452": {
+"monthly": "139.00",
+"quarterly": "417.00",
+"semiannually": "834.01",
+"annually": "1668.01",
+"biennially": "3336.02",
+"triennially": "5235.71"
+},
+"453": {
+"monthly": "146.72",
+"quarterly": "440.17",
+"semiannually": "880.34",
+"annually": "1760.68",
+"biennially": "3521.37",
+"triennially": "4934.53"
+},
+"454": {
+"monthly": "154.45",
+"quarterly": "463.34",
+"semiannually": "926.68",
+"annually": "1853.36",
+"biennially": "3706.71",
+"triennially": "5560.07"
+},
+"455": {
+"monthly": "208.51",
+"quarterly": "625.52",
+"semiannually": "1251.03",
+"annually": "2502.06",
+"biennially": "5004.12",
+"triennially": "7506.19"
+},
+"456": {
+"monthly": "270.29",
+"quarterly": "810.86",
+"semiannually": "1621.72",
+"annually": "3243.44",
+"biennially": "6486.88",
+"triennially": "9730.32"
+},
+"457": {
+"monthly": "77.22",
+"quarterly": "230.11",
+"semiannually": "459.45",
+"annually": "918.14",
+"biennially": "1835.50",
+"triennially": "2752.86"
+},
+"458": {
+"monthly": "154.45",
+"quarterly": "463.34",
+"semiannually": "926.68",
+"annually": "1853.36",
+"biennially": "3706.71",
+"triennially": "5560.07"
+},
+"459": {
+"monthly": "193.06",
+"quarterly": "579.18",
+"semiannually": "1158.36",
+"annually": "2316.72",
+"biennially": "4633.43",
+"triennially": "6950.15"
+},
+"101": {
+"monthly": "77.22",
+"quarterly": "220.07",
+"semiannually": "416.98",
+"annually": "787.63",
+"biennially": "1482.60",
+"triennially": "2223.91"
+},
+"142": {
+"monthly": "100.39",
+"quarterly": "286.10",
+"semiannually": "542.09",
+"annually": "1023.95",
+"biennially": "1927.43",
+"triennially": "2891.15"
+},
+"138": {
+"monthly": "115.83",
+"quarterly": "330.12",
+"semiannually": "625.49",
+"annually": "1181.49",
+"biennially": "2223.98",
+"triennially": "3335.98"
+},
+"143": {
+"monthly": "231.67",
+"quarterly": "660.27",
+"semiannually": "1251.03",
+"annually": "2363.06",
+"biennially": "4448.12",
+"triennially": "6672.19"
+},
+"33": {
+"monthly": "54.05",
+"quarterly": "154.04",
+"semiannually": "291.87",
+"annually": "551.32",
+"biennially": "1042.41",
+"triennially": "1556.67"
+},
+"34": {
+"monthly": "69.50",
+"quarterly": "198.06",
+"semiannually": "375.28",
+"annually": "708.86",
+"biennially": "1334.33",
+"triennially": "2001.50"
+},
+"35": {
+"monthly": "100.39",
+"quarterly": "286.10",
+"semiannually": "542.09",
+"annually": "1023.95",
+"biennially": "1927.43",
+"triennially": "2891.15"
+},
+"82": {
+"monthly": "2.31",
+"quarterly": "6.23",
+"semiannually": "11.08",
+"annually": "19.39",
+"biennially": "33.25",
+"triennially": "41.56"
+},
+"76": {
+"monthly": "3.08",
+"quarterly": "8.32",
+"semiannually": "14.79",
+"annually": "25.88",
+"biennially": "44.37",
+"triennially": "55.46"
+},
+"135": {
+"monthly": "4.63",
+"quarterly": "12.49",
+"semiannually": "22.20",
+"annually": "38.85",
+"biennially": "66.61",
+"triennially": "83.27"
+},
+"510": {
+"monthly": "3.85",
+"quarterly": "10.40",
+"semiannually": "19.65",
+"annually": "36.99",
+"biennially": "69.37",
+"triennially": "97.11"
+},
+"467": {
+"monthly": "6.17",
+"quarterly": "16.66",
+"semiannually": "31.47",
+"annually": "59.23",
+"biennially": "111.07",
+"triennially": "155.50"
+},
+"468": {
+"monthly": "7.71",
+"quarterly": "20.83",
+"semiannually": "39.35",
+"annually": "74.06",
+"biennially": "138.87",
+"triennially": "194.42"
+},
+"469": {
+"monthly": "11.58",
+"quarterly": "31.25",
+"semiannually": "59.04",
+"annually": "111.13",
+"biennially": "208.37",
+"triennially": "291.72"
+},
+"470": {
+"monthly": "15.44",
+"quarterly": "41.68",
+"semiannually": "78.73",
+"annually": "148.20",
+"biennially": "277.88",
+"triennially": "389.03"
+},
+"471": {
+"monthly": "19.30",
+"quarterly": "52.11",
+"semiannually": "98.43",
+"annually": "185.27",
+"biennially": "347.38",
+"triennially": "486.34"
+},
+"472": {
+"monthly": "27.02",
+"quarterly": "72.96",
+"semiannually": "137.81",
+"annually": "259.41",
+"biennially": "486.39",
+"triennially": "680.95"
+},
+"473": {
+"monthly": "42.47",
+"quarterly": "114.66",
+"semiannually": "216.58",
+"annually": "407.68",
+"biennially": "764.41",
+"triennially": "1070.17"
+},
+"474": {
+"monthly": "69.50",
+"quarterly": "187.64",
+"semiannually": "354.43",
+"annually": "667.16",
+"biennially": "1250.94",
+"triennially": "1751.32"
+},
+"475": {
+"monthly": "92.66",
+"quarterly": "250.19",
+"semiannually": "472.59",
+"annually": "889.58",
+"biennially": "1667.96",
+"triennially": "2335.15"
+},
+"137": {
+"monthly": "7.71",
+"quarterly": "20.83",
+"semiannually": "37.03",
+"annually": "64.80",
+"biennially": "129.61",
+"triennially": "194.41"
+},
+"79": {
+"monthly": "11.58",
+"quarterly": "31.25",
+"semiannually": "55.56",
+"annually": "97.24",
+"biennially": "194.48",
+"triennially": "291.72"
+},
+"81": {
+"monthly": "19.30",
+"quarterly": "52.11",
+"semiannually": "92.63",
+"annually": "162.11",
+"biennially": "115.71",
+"triennially": "486.33"
+},
+"80": {
+"monthly": "27.02",
+"quarterly": "72.96",
+"semiannually": "129.70",
+"annually": "226.98",
+"biennially": "453.96",
+"triennially": "680.94"
+},
+"45": {
+"annually": "26.99"
+},
+"46": {
+"annually": "69.47"
+},
+"47": {
+"annually": "92.63"
+},
+"97": {
+"monthly": "4.63",
+"quarterly": "12.49",
+"semiannually": "22.20",
+"annually": "38.85",
+"biennially": "66.61",
+"triennially": "83.27"
+},
+"38": {
+"monthly": "1.51",
+"quarterly": "4.52",
+"semiannually": "6.90",
+"annually": "9.23"
+},
+"39": {
+"monthly": "2.28",
+"quarterly": "6.83",
+"semiannually": "11.54",
+"annually": "18.07"
+},
+"40": {
+"monthly": "3.82",
+"quarterly": "11.47",
+"semiannually": "22.94",
+"annually": "45.87"
+},
+"141": {
+"monthly": "4.60",
+"quarterly": "13.79",
+"semiannually": "27.57",
+"annually": "55.14"
+},
+"478": {
+"monthly": "7.71",
+"quarterly": "20.83",
+"semiannually": "39.35",
+"annually": "74.06",
+"biennially": "138.87",
+"triennially": "194.42"
+},
+"479": {
+"monthly": "11.58",
+"quarterly": "31.25",
+"semiannually": "59.04",
+"annually": "111.13",
+"biennially": "208.37",
+"triennially": "291.72"
+},
+"480": {
+"monthly": "15.44",
+"quarterly": "41.68",
+"semiannually": "78.73",
+"annually": "148.20",
+"biennially": "277.88",
+"triennially": "389.03"
+},
+"481": {
+"monthly": "19.30",
+"quarterly": "52.11",
+"semiannually": "98.43",
+"annually": "185.27",
+"biennially": "347.38",
+"triennially": "486.34"
+},
+"482": {
+"monthly": "27.02",
+"quarterly": "72.96",
+"semiannually": "137.81",
+"annually": "259.41",
+"biennially": "486.39",
+"triennially": "680.95"
+},
+"483": {
+"monthly": "42.47",
+"quarterly": "114.66",
+"semiannually": "216.58",
+"annually": "407.68",
+"biennially": "764.41",
+"triennially": "1070.17"
+},
+"484": {
+"monthly": "69.50",
+"quarterly": "187.64",
+"semiannually": "354.43",
+"annually": "667.16",
+"biennially": "1250.94",
+"triennially": "1751.32"
+},
+"485": {
+"monthly": "92.66",
+"quarterly": "250.19",
+"semiannually": "472.59",
+"annually": "889.58",
+"biennially": "1667.96",
+"triennially": "2335.15"
+}
+}

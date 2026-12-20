@@ -1,0 +1,42 @@
+[
+ {
+  "id": "paypal_ppcpv",
+  "label": "PayPal (Paypal, Debit or Credit Card)"
+ },
+ {
+  "id": "coinpayments",
+  "label": "CoinPayments (Crypto - BTC, ETH , USDT, USDC, XMR etc.)"
+ },
+ {
+  "id": "coingate",
+  "label": "CoinGate+BinancePay (Crypto - BTC, ETH , USDT, USDC, XMR etc.)"
+ },
+ {
+  "id": "cryptomusgateway",
+  "label": "Cryptomus (Crypto - BTC, ETH , USDT, USDC, XMR etc.)"
+ },
+ {
+  "id": "razorpay",
+  "label": "RazorPay (Credit/Debit Card/Net Banking/Wallet)[Worldwide]"
+ },
+ {
+  "id": "cashfree",
+  "label": "Cashfree (UPI, NetBanking, Credit/Debit Cards, etc.)[Worldwide]"
+ },
+ {
+  "id": "paytm",
+  "label": "Paytm (Wallet/UPI/NetBanking/Cards)(For India ONLY)"
+ },
+ {
+  "id": "manualtransfer",
+  "label": "Manual Transfer (UPI/QR Code and Other Manual Payment mode)"
+ },
+ {
+  "id": "manualtransfercrypto",
+  "label": "Manual Transfer (Crypto - BTC, LTC, USDT, USDC etc. and all others.)"
+ },
+ {
+  "id": "payoneermanual",
+  "label": "Payoneer Manual"
+ }
+]

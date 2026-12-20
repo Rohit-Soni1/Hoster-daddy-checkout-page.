@@ -27,6 +27,7 @@
     cur = s.value; document.documentElement.dataset.cur = cur;
     try { localStorage.setItem('hd-cur', cur); } catch (e) {}
     applyCurrency(); refreshCycles();
+    document.dispatchEvent(new CustomEvent('hd:cur', { detail: cur }));
   }));
 
   /* ---------- billing cycle segmented control ---------- */
